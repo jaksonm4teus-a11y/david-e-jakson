@@ -1,0 +1,89 @@
+body { font-family: sans-serif;
+ background: #f5f5f5;
+margin: 0;
+padding: 0;
+} 
+.pagina{ 
+display: grid; 
+grid-template-columns: 1fr 1fr;
+ min-height: 100vh;
+ }
+.lado-esquerdo {
+ background: #1a1a2e;
+color: white;
+ padding: 60px 50px;
+display: flex;
+ flex-direction: column;
+justify-content: center;
+ }
+.lado-esquerdo h1 { 
+font-size: 42px;
+margin-bottom: 16px;
+} 
+.lado-esquerdo p {
+color: #aaa;
+ font-size: 16px;
+ margin-bottom: 30px;
+ } 
+.lado-direito {
+ background: white;
+ padding: 60px 50px;
+ display: flex;
+ align-items: center;
+ justify-content: center;
+} 
+.formulario {
+                                            
+width: 100%; max-width: 420px;
+ } 
+ .formulario h2 { font-size: 24px;
+margin-bottom: 24px;
+ } 
+ input, textarea { width: 100%; 
+padding: 14px; 
+border: 2px solid #ddd;
+font-size: 15px;
+ margin-bottom: 16px;
+font-family: sans-serif;
+ }
+button {
+ width: 100%;
+ padding: 16px;
+  background: #0000ff;
+ color: white;
+  border: none; 
+ font-size: 16px;
+
+ font-weight: bold;
+ cursor: pointer; 
+ }
+ #resultado {
+ margin-top: 18px;
+ padding: 14px;
+ font-size: 15px;
+ font-weight: bold;
+ text-align: center;
+  display: none;
+ }
+   </style> 
+   </head>
+    <body> 
+    <div class="pagina"> <!-- LADO ESQUERDO: apresentação -->
+     <div class="lado-esquerdo"> 
+     <h1>informações do dia! 🚀</h1>
+      <p>Entre na lista e receba novidades antes de todo mundo.</p>
+       </div> <!-- LADO DIREITO: formulário --> 
+       <div class="lado-direito">
+        <div class="formulario">
+         <h2>Cadastre-se grátis</h2> 
+         <input type="text" id="nome" placeholder="Seu nome completo"> 
+         <input type="email" id="email" placeholder="Seu melhor e-mail"> 
+         <textarea id="mensagem" placeholder="Por que quer entrar?">
+         </textarea> 
+         <button id="btnEnviar">Quero Entrar! ✨</button> 
+         <p id="resultado"></p> 
+         </div> 
+         </div> 
+         </div> 
+         <script>
+          // ===================================================== // TODO 1: Use querySelector para pegar os elementos // Dica: lembre de colocar # antes do ID! // ===================================================== let campoNome = /* escreva aqui */; let campoEmail = /* escreva aqui */; let campoMensagem = /* escreva aqui */; let resultado = /* escreva aqui */; // O botão já está pego — veja como fica: let botao = document.querySelector("#btnEnviar"); // Quando o botão for clicado: botao.addEventListener("click", function() { // ===================================================== // TODO 2: Guarde o que o usuário digitou em variáveis // Dica: use .value para pegar o texto do campo // ===================================================== let nome = /* escreva aqui */; let email = /* escreva aqui */; // ===================================================== // TODO 3: Verifique se nome ou email estão vazios // Dica: string vazia é assim: "" // ===================================================== if (/* escreva a condição */) { resultado.textContent = "⚠️ Preencha nome e e-mail!"; resultado.style.color = "red"; resultado.style.display = "block"; } else { // ===================================================== // TODO 4: Mostre uma mensagem de sucesso com o nome! // ===================================================== resultado.textContent = /* escreva a mensagem */; resultado.style.color = "green"; resultado.style.display = "block"; } }); </script> </body> </html>
